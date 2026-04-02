@@ -1,0 +1,12 @@
+# Chặn thư mục biên dịch của QuestaSim ở bất kỳ đâu
+work/
+*/work/
+
+# Chặn các file log và file sóng mô phỏng
+transcript
+modelsim.ini
+*.wlf
+*.vstf
+*.vcd
+*.fst
+*.log

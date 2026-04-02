@@ -1,0 +1,139 @@
+D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/cu_alu.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/cu_alu.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module cu_alu
+
+Top level modules:
+	cu_alu
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/instruction_memory.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/instruction_memory.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module instruction_memory
+
+Top level modules:
+	instruction_memory
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/writeback_cycle.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/writeback_cycle.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module writeback_cycle
+
+Top level modules:
+	writeback_cycle
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/rv_primitives.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/rv_primitives.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module rv_adder
+-- Compiling module mux_2x1
+-- Compiling module mux_3x1
+
+Top level modules:
+	rv_adder
+	mux_2x1
+	mux_3x1
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/ctrl_unit.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/ctrl_unit.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module ctrl_unit
+
+Top level modules:
+	ctrl_unit
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/cu_main.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/cu_main.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module cu_main
+
+Top level modules:
+	cu_main
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/imm_gen.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/imm_gen.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module imm_gen
+
+Top level modules:
+	imm_gen
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/decode_stage.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/decode_stage.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module decode_cycle
+
+Top level modules:
+	decode_cycle
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/top_module.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/top_module.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module rv32i_core_top
+
+Top level modules:
+	rv32i_core_top
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/fetch_cycle.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/fetch_cycle.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module fetch_cycle
+-- Compiling module pc_reg
+
+Top level modules:
+	fetch_cycle
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/hazard_unit.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/hazard_unit.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module hazard_unit
+
+Top level modules:
+	hazard_unit
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/alu_core.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/alu_core.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module alu_core
+
+Top level modules:
+	alu_core
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/execute_cycle.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/execute_cycle.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module execute_cycle
+
+Top level modules:
+	execute_cycle
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/pc.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/pc.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module pc
+
+Top level modules:
+	pc
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/reg_file.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/reg_file.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module reg_file
+
+Top level modules:
+	reg_file
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/pipeline.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/pipeline.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module reg_if_id
+-- Compiling module reg_id_ex
+-- Compiling module reg_ex_mem
+-- Compiling module reg_mem_wb
+
+Top level modules:
+	reg_if_id
+	reg_id_ex
+	reg_ex_mem
+	reg_mem_wb
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/tb_top.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/tb_top.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module tb_top
+
+Top level modules:
+	tb_top
+
+} {} {}} D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/memory_cycle.v {1 {vlog -work work -vopt -stats=none D:/QuestaSim/RISC_V_Pipeline/RISC_V_Pipeline_src/memory_cycle.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module memory_cycle
+-- Compiling module data_memory
+
+Top level modules:
+	memory_cycle
+
+} {} {}}
